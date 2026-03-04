@@ -1,0 +1,9 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/ReilEgor/Vaca-backend.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/ReilEgor/Vaca-frontend.git
+[submodule "shared"]
+	path = shared
+	url = https://github.com/ReilEgor/Vaca-shared.git

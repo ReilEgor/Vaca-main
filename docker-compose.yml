@@ -1,0 +1,15 @@
+name: vaca-main
+
+include:
+  - ./backend/deployments/docker-compose.yml
+  - ./frontend/docker-compose.yml
+  - ./shared/deployments/docker-compose.yml
+
+services:
+  hello:
+    image: alpine
+    command: echo "Vaca is coming soon..."
+
+networks:
+  app-network:
+    driver: bridge
